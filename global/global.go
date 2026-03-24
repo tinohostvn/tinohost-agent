@@ -42,11 +42,11 @@ var (
 )
 
 func RepoURL() string {
-	return "https://resource.tinohost.com/package/v2"
+	return "https://raw.githubusercontent.com/tinohostvn/appstore/main/package"
 }
 func ResourceURL() string {
-	return "https://resource.tinohost.com/resource/v2"
+	return "https://raw.githubusercontent.com/tinohostvn/appstore/main/resource"
 }
 func AppRepoURL() string {
-	return "https://apps.tinohost.com"
+	return "https://raw.githubusercontent.com/tinohostvn/appstore/main/apps"
 }
